@@ -1,0 +1,2918 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aghiad | نسخ الأكواد الكاملة</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f6f0;color:#302c27;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+main{max-width:1100px;margin:auto;padding:45px 24px}h1{font-size:30px;margin:0 0 15px}h2{font-size:20px;overflow-wrap:anywhere}
+header{border-bottom:2px solid #9a4e32;padding-bottom:30px;margin-bottom:30px}p{margin:8px 0}a{color:#87452d}
+.file{padding-block:20px 36px;border-bottom:1px solid #d4c5b3}.file h2{margin-bottom:12px}.file bdi{font-family:monospace}
+button{font:inherit;border:0;background:#9a4e32;color:#fff8ef;padding:9px 20px;cursor:pointer;margin-block:12px;border-radius:3px}
+button:hover{background:#793b25}button:focus-visible,a:focus-visible,pre:focus-visible{outline:3px solid #87452d;outline-offset:4px}
+pre{direction:ltr;text-align:left;max-height:650px;overflow:auto;background:#eee8de;border:1px solid #d6c9b7;padding:20px;border-radius:3px;line-height:1.65;font-size:13px;tab-size:2;white-space:pre}
+code{font-family:Consolas,Menlo,monospace}.notice{color:#665747}#copy-status{position:fixed;bottom:20px;inset-inline:20px;margin:auto;max-width:500px;background:#302c27;color:#fff8ef;padding:10px 20px;text-align:center;border-radius:3px}#copy-status:empty{display:none}
+@media(max-width:600px){main{padding:28px 18px}h1{font-size:25px}h2{font-size:17px}pre{font-size:11px;padding:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Aghiad | الأكواد الكاملة للنسخ واللصق</h1>
+<p>كل ملف في مربع مستقل، مع اسمه ولغته وامتداده ومكان لصقه. اضغط زر النسخ الخاص بالملف، ثم استبدل محتوى الملف القديم كاملا.</p>
+<p class="notice">المشروع يستخدم React وTypeScript. انسخ مجلدات الصور والخطوط من حزمة المصدر أيضا، ثم اتبع README-AR.md للتشغيل. لا تلصق TSX في ملف HTML أو JavaScript.</p>
+<p><a href="README-AR.md">دليل النسخ والتشغيل والنشر</a> | <a href="SOURCE-CODE.md" download>تنزيل الأكواد بصيغة Markdown</a></p>
+</header>
+<section class="file" aria-labelledby="file-1"><h2 id="file-1">اسم الملف 1: <bdi>index.html</bdi></h2><p>لغة الملف: <strong>HTML</strong></p><p>امتداد الملف: <bdi>.html</bdi></p><p>مكان اللصق: المجلد الرئيسي للموقع. ملف HTML الذي يشغل واجهة React.</p><button type="button" data-code="code-1">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-1">&lt;!doctype html&gt;
+&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+    &lt;meta name=&quot;theme-color&quot; content=&quot;#f9f6f0&quot; /&gt;
+    &lt;meta
+      name=&quot;description&quot;
+      content=&quot;ملف أعمال أغيد Aghiad. إنشاء وتنفيذ المشاريع بمساعدة أدوات الذكاء الاصطناعي. استكشف مشاريعي الثلاثة ومواقعها الفعلية.&quot;
+    /&gt;
+    &lt;meta property=&quot;og:title&quot; content=&quot;Aghiad | أغيد - ملف الأعمال&quot; /&gt;
+    &lt;meta
+      property=&quot;og:description&quot;
+      content=&quot;من الفكرة إلى واقع رقمي. مشاريعي التي أنشأتها بمساعدة أدوات الذكاء الاصطناعي.&quot;
+    /&gt;
+    &lt;meta property=&quot;og:type&quot; content=&quot;website&quot; /&gt;
+    &lt;meta property=&quot;og:locale&quot; content=&quot;ar_AR&quot; /&gt;
+    &lt;link rel=&quot;icon&quot; type=&quot;image/svg+xml&quot; href=&quot;./favicon.svg&quot; /&gt;
+    &lt;link rel=&quot;preload&quot; as=&quot;image&quot; href=&quot;./images/aghiad-studio.jpg&quot; /&gt;
+    &lt;title&gt;Aghiad | أغيد - ملف الأعمال&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;
+    &lt;script type=&quot;module&quot; src=&quot;/src/main.tsx&quot;&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre></section>
+<section class="file" aria-labelledby="file-2"><h2 id="file-2">اسم الملف 2: <bdi>src/App.tsx</bdi></h2><p>لغة الملف: <strong>TypeScript مع JSX (TSX)</strong></p><p>امتداد الملف: <bdi>.tsx</bdi></p><p>مكان اللصق: داخل مجلد src. استبدل محتوى App.tsx كاملا بهذا الكود.</p><button type="button" data-code="code-2">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-2">import { useEffect, useRef, useState } from &quot;react&quot;;
+import { AnimatePresence, motion, useReducedMotion } from &quot;framer-motion&quot;;
+import type { Variants } from &quot;framer-motion&quot;;
+import {
+  ArrowDown,
+  ArrowLeft,
+  ArrowUp,
+  ArrowUpLeft,
+  Globe2,
+  Maximize2,
+  Menu,
+  X,
+} from &quot;lucide-react&quot;;
+import { copy, projects } from &quot;./content&quot;;
+import type { Language, SectionId } from &quot;./content&quot;;
+import ProjectPreview from &quot;./components/ProjectPreview&quot;;
+
+const sectionIds: SectionId[] = [&quot;home&quot;, &quot;projects&quot;, &quot;about&quot;];
+const reveal: Variants = {
+  hidden: { opacity: 0, y: 25 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.75, ease: [0.22, 1, 0.36, 1] },
+  },
+};
+const stagger: Variants = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.12, delayChildren: 0.08 } },
+};
+
+function initialLanguage(): Language {
+  try {
+    return localStorage.getItem(&quot;aghiad-language&quot;) === &quot;en&quot; ? &quot;en&quot; : &quot;ar&quot;;
+  } catch {
+    return &quot;ar&quot;;
+  }
+}
+
+function Wordmark({
+  label,
+  onNavigate,
+  footer = false,
+}: {
+  label: string;
+  onNavigate?: () =&gt; void;
+  footer?: boolean;
+}) {
+  return (
+    &lt;a
+      href=&quot;#home&quot;
+      className={`wordmark${footer ? &quot; footer-wordmark&quot; : &quot;&quot;}`}
+      dir=&quot;ltr&quot;
+      aria-label={label}
+      onClick={onNavigate}
+    &gt;
+      Aghiad&lt;span&gt;.&lt;/span&gt;
+    &lt;/a&gt;
+  );
+}
+
+export default function App() {
+  const [language, setLanguage] = useState&lt;Language&gt;(initialLanguage);
+  const [activeSection, setActiveSection] = useState&lt;SectionId&gt;(&quot;home&quot;);
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [previewIndex, setPreviewIndex] = useState&lt;number | null&gt;(null);
+  const menuButton = useRef&lt;HTMLButtonElement&gt;(null);
+  const reduceMotion = useReducedMotion();
+  const t = copy[language];
+  const direction = language === &quot;ar&quot; ? &quot;rtl&quot; : &quot;ltr&quot;;
+
+  useEffect(() =&gt; {
+    document.documentElement.lang = language;
+    document.documentElement.dir = direction;
+    document.title = t.pageTitle;
+    document
+      .querySelector(&#x27;meta[name=&quot;description&quot;]&#x27;)
+      ?.setAttribute(&quot;content&quot;, t.pageDescription);
+    document
+      .querySelector(&#x27;meta[property=&quot;og:title&quot;]&#x27;)
+      ?.setAttribute(&quot;content&quot;, t.pageTitle);
+    document
+      .querySelector(&#x27;meta[property=&quot;og:locale&quot;]&#x27;)
+      ?.setAttribute(&quot;content&quot;, language === &quot;ar&quot; ? &quot;ar_AR&quot; : &quot;en_US&quot;);
+    try {
+      localStorage.setItem(&quot;aghiad-language&quot;, language);
+    } catch {
+      /* Navigation still works when browser storage is unavailable. */
+    }
+  }, [language, direction, t]);
+
+  useEffect(() =&gt; {
+    let frame = 0;
+    const update = () =&gt; {
+      setScrolled(window.scrollY &gt; 20);
+      let current: SectionId = &quot;home&quot;;
+      for (const id of sectionIds) {
+        const element = document.getElementById(id);
+        if (
+          element &amp;&amp;
+          element.getBoundingClientRect().top &lt;= window.innerHeight * 0.4
+        )
+          current = id;
+      }
+      if (
+        window.scrollY &gt; 0 &amp;&amp;
+        window.scrollY + window.innerHeight &gt;=
+          document.documentElement.scrollHeight - 4
+      )
+        current = &quot;about&quot;;
+      setActiveSection(current);
+    };
+    const onScroll = () =&gt; {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener(&quot;scroll&quot;, onScroll, { passive: true });
+    window.addEventListener(&quot;resize&quot;, onScroll);
+    return () =&gt; {
+      cancelAnimationFrame(frame);
+      window.removeEventListener(&quot;scroll&quot;, onScroll);
+      window.removeEventListener(&quot;resize&quot;, onScroll);
+    };
+  }, [language]);
+
+  useEffect(() =&gt; {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) =&gt; {
+      if (event.key === &quot;Escape&quot;) {
+        setMenuOpen(false);
+        menuButton.current?.focus();
+      }
+    };
+    const onResize = () =&gt; {
+      if (window.innerWidth &gt; 800) setMenuOpen(false);
+    };
+    document.addEventListener(&quot;keydown&quot;, onKeyDown);
+    window.addEventListener(&quot;resize&quot;, onResize);
+    return () =&gt; {
+      document.removeEventListener(&quot;keydown&quot;, onKeyDown);
+      window.removeEventListener(&quot;resize&quot;, onResize);
+    };
+  }, [menuOpen]);
+
+  const navigate = (id: SectionId) =&gt; {
+    setActiveSection(id);
+    setMenuOpen(false);
+  };
+  const toggleLanguage = () =&gt; {
+    setLanguage((current) =&gt; (current === &quot;ar&quot; ? &quot;en&quot; : &quot;ar&quot;));
+    setMenuOpen(false);
+  };
+
+  return (
+    &lt;div className=&quot;portfolio&quot; dir={direction}&gt;
+      &lt;a className=&quot;skip-link&quot; href=&quot;#main-content&quot;&gt;
+        {t.skip}
+      &lt;/a&gt;
+      &lt;header
+        className={`site-header${scrolled ? &quot; is-scrolled&quot; : &quot;&quot;}${menuOpen ? &quot; menu-is-open&quot; : &quot;&quot;}`}
+      &gt;
+        &lt;div className=&quot;shell header-inner&quot;&gt;
+          &lt;Wordmark label={t.brandLabel} onNavigate={() =&gt; navigate(&quot;home&quot;)} /&gt;
+          &lt;nav className=&quot;desktop-nav&quot; aria-label={t.navigationLabel}&gt;
+            {sectionIds.map((id) =&gt; (
+              &lt;a
+                key={id}
+                href={`#${id}`}
+                aria-current={activeSection === id ? &quot;location&quot; : undefined}
+                onClick={() =&gt; navigate(id)}
+              &gt;
+                {t.nav[id]}
+              &lt;/a&gt;
+            ))}
+          &lt;/nav&gt;
+          &lt;div className=&quot;header-actions&quot;&gt;
+            &lt;a
+              className=&quot;header-work-link&quot;
+              href=&quot;#projects&quot;
+              onClick={() =&gt; navigate(&quot;projects&quot;)}
+            &gt;
+              {t.headerLink}
+              &lt;ArrowUpLeft
+                size={17}
+                strokeWidth={1.4}
+                className=&quot;directional-icon&quot;
+                aria-hidden=&quot;true&quot;
+              /&gt;
+            &lt;/a&gt;
+            &lt;span className=&quot;header-separator&quot; aria-hidden=&quot;true&quot; /&gt;
+            &lt;button
+              className=&quot;language-toggle&quot;
+              type=&quot;button&quot;
+              onClick={toggleLanguage}
+              aria-label={t.language}
+            &gt;
+              &lt;Globe2 size={16} strokeWidth={1.4} aria-hidden=&quot;true&quot; /&gt;
+              &lt;span lang={language === &quot;ar&quot; ? &quot;en&quot; : &quot;ar&quot;}&gt;
+                {language === &quot;ar&quot; ? &quot;EN&quot; : &quot;العربية&quot;}
+              &lt;/span&gt;
+            &lt;/button&gt;
+            &lt;button
+              ref={menuButton}
+              className=&quot;menu-toggle&quot;
+              type=&quot;button&quot;
+              aria-label={menuOpen ? t.closeMenu : t.openMenu}
+              aria-expanded={menuOpen}
+              aria-controls={menuOpen ? &quot;mobile-navigation&quot; : undefined}
+              onClick={() =&gt; setMenuOpen((open) =&gt; !open)}
+            &gt;
+              {menuOpen ? (
+                &lt;X size={23} strokeWidth={1.4} /&gt;
+              ) : (
+                &lt;Menu size={23} strokeWidth={1.4} /&gt;
+              )}
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;AnimatePresence&gt;
+          {menuOpen &amp;&amp; (
+            &lt;motion.nav
+              id=&quot;mobile-navigation&quot;
+              className=&quot;mobile-nav&quot;
+              aria-label={t.mobileNavigation}
+              initial={reduceMotion ? false : { opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: reduceMotion ? 0 : 0.25 }}
+            &gt;
+              {sectionIds.map((id, index) =&gt; (
+                &lt;a
+                  key={id}
+                  href={`#${id}`}
+                  aria-current={activeSection === id ? &quot;location&quot; : undefined}
+                  onClick={() =&gt; navigate(id)}
+                &gt;
+                  &lt;span&gt;{t.nav[id]}&lt;/span&gt;
+                  &lt;span className=&quot;nav-index&quot; aria-hidden=&quot;true&quot;&gt;
+                    0{index + 1}
+                  &lt;/span&gt;
+                &lt;/a&gt;
+              ))}
+            &lt;/motion.nav&gt;
+          )}
+        &lt;/AnimatePresence&gt;
+      &lt;/header&gt;
+      {menuOpen &amp;&amp; (
+        &lt;button
+          type=&quot;button&quot;
+          tabIndex={-1}
+          className=&quot;menu-backdrop&quot;
+          aria-label={t.closeMenu}
+          onClick={() =&gt; setMenuOpen(false)}
+        /&gt;
+      )}
+
+      &lt;main id=&quot;main-content&quot; tabIndex={-1}&gt;
+        &lt;section id=&quot;home&quot; className=&quot;hero&quot; aria-labelledby=&quot;hero-heading&quot;&gt;
+          &lt;motion.img
+            className=&quot;hero-image&quot;
+            src=&quot;./images/aghiad-studio.jpg&quot;
+            width={1280}
+            height={720}
+            alt=&quot;&quot;
+            fetchPriority=&quot;high&quot;
+            initial={reduceMotion ? false : { scale: 1.045 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 2, ease: &quot;easeOut&quot; }}
+          /&gt;
+          &lt;div className=&quot;hero-wash&quot; aria-hidden=&quot;true&quot; /&gt;
+          &lt;div className=&quot;shell hero-inner&quot;&gt;
+            &lt;motion.div
+              className=&quot;hero-copy&quot;
+              dir={direction}
+              initial={reduceMotion ? false : &quot;hidden&quot;}
+              animate=&quot;visible&quot;
+              variants={stagger}
+            &gt;
+              &lt;motion.p className=&quot;eyebrow hero-eyebrow&quot; variants={reveal}&gt;
+                &lt;span aria-hidden=&quot;true&quot; /&gt;
+                {t.heroEyebrow}
+              &lt;/motion.p&gt;
+              &lt;motion.h1
+                id=&quot;hero-heading&quot;
+                className=&quot;hero-name&quot;
+                dir=&quot;ltr&quot;
+                variants={reveal}
+              &gt;
+                Aghiad&lt;span&gt;.&lt;/span&gt;
+              &lt;/motion.h1&gt;
+              &lt;motion.p className=&quot;hero-headline&quot; variants={reveal}&gt;
+                {t.heroLine} &lt;br /&gt;
+                &lt;span&gt;{t.heroAccent}&lt;/span&gt;
+              &lt;/motion.p&gt;
+              &lt;motion.p className=&quot;hero-description&quot; variants={reveal}&gt;
+                {t.heroDescription}
+              &lt;/motion.p&gt;
+              &lt;motion.div className=&quot;hero-actions&quot; variants={reveal}&gt;
+                &lt;a className=&quot;button button-clay&quot; href=&quot;#projects&quot;&gt;
+                  {t.discover}
+                  &lt;ArrowLeft
+                    className=&quot;directional-icon&quot;
+                    size={19}
+                    strokeWidth={1.4}
+                    aria-hidden=&quot;true&quot;
+                  /&gt;
+                &lt;/a&gt;
+                &lt;a className=&quot;quiet-link&quot; href=&quot;#about&quot;&gt;
+                  {t.aboutLink}
+                  &lt;ArrowUpLeft
+                    className=&quot;directional-icon&quot;
+                    size={17}
+                    strokeWidth={1.4}
+                    aria-hidden=&quot;true&quot;
+                  /&gt;
+                &lt;/a&gt;
+              &lt;/motion.div&gt;
+            &lt;/motion.div&gt;
+          &lt;/div&gt;
+          &lt;a className=&quot;hero-scroll&quot; href=&quot;#projects&quot;&gt;
+            &lt;span&gt;{t.scroll}&lt;/span&gt;
+            &lt;ArrowDown size={15} strokeWidth={1.4} aria-hidden=&quot;true&quot; /&gt;
+          &lt;/a&gt;
+        &lt;/section&gt;
+
+        &lt;section
+          id=&quot;projects&quot;
+          className=&quot;projects-section&quot;
+          aria-labelledby=&quot;projects-heading&quot;
+        &gt;
+          &lt;div className=&quot;shell&quot;&gt;
+            &lt;motion.div
+              className=&quot;section-heading&quot;
+              variants={stagger}
+              initial={reduceMotion ? false : &quot;hidden&quot;}
+              whileInView=&quot;visible&quot;
+              viewport={{ once: true, amount: 0.3 }}
+            &gt;
+              &lt;motion.div variants={reveal}&gt;
+                &lt;p className=&quot;eyebrow section-eyebrow&quot;&gt;
+                  &lt;span aria-hidden=&quot;true&quot; /&gt;
+                  {t.projectsLabel}
+                &lt;/p&gt;
+                &lt;h2 id=&quot;projects-heading&quot;&gt;{t.projectsTitle}&lt;/h2&gt;
+              &lt;/motion.div&gt;
+              &lt;motion.p className=&quot;section-intro&quot; variants={reveal}&gt;
+                {t.projectsIntro}
+              &lt;/motion.p&gt;
+            &lt;/motion.div&gt;
+
+            &lt;motion.div
+              className=&quot;projects-grid&quot;
+              variants={stagger}
+              initial={reduceMotion ? false : &quot;hidden&quot;}
+              whileInView=&quot;visible&quot;
+              viewport={{ once: true, amount: 0.12 }}
+            &gt;
+              {projects.map((project, index) =&gt; (
+                &lt;motion.article
+                  key={project.id}
+                  className=&quot;project-card&quot;
+                  variants={reveal}
+                &gt;
+                  &lt;button
+                    className={`project-preview preview-${project.tone}`}
+                    type=&quot;button&quot;
+                    onClick={() =&gt; setPreviewIndex(index)}
+                    aria-label={`${t.preview}: ${project.name}`}
+                    aria-haspopup=&quot;dialog&quot;
+                  &gt;
+                    &lt;img
+                      src={project.image}
+                      alt={`${t.previewAlt} ${project.name}`}
+                      width={1440}
+                      height={1000}
+                      loading=&quot;lazy&quot;
+                      decoding=&quot;async&quot;
+                    /&gt;
+                    &lt;span className=&quot;preview-zoom&quot; aria-hidden=&quot;true&quot;&gt;
+                      &lt;Maximize2 size={18} strokeWidth={1.4} /&gt;
+                    &lt;/span&gt;
+                  &lt;/button&gt;
+                  &lt;div className=&quot;project-info&quot;&gt;
+                    &lt;p className=&quot;project-meta&quot;&gt;
+                      &lt;span&gt;{project.category[language]}&lt;/span&gt;
+                      &lt;span className=&quot;project-index&quot; dir=&quot;ltr&quot;&gt;
+                        {project.id}
+                      &lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;h3 className=&quot;project-title&quot;&gt;
+                      &lt;bdi lang={project.nameLanguage}&gt;{project.name}&lt;/bdi&gt;
+                    &lt;/h3&gt;
+                    &lt;p className=&quot;project-description&quot;&gt;
+                      {project.description[language]}
+                    &lt;/p&gt;
+                    &lt;a
+                      className=&quot;project-link&quot;
+                      href={project.url}
+                      target=&quot;_blank&quot;
+                      rel=&quot;noopener noreferrer&quot;
+                      aria-label={`${t.projectVisit}: ${project.name}. ${t.newTab}`}
+                    &gt;
+                      &lt;span&gt;{t.projectVisit}&lt;/span&gt;
+                      &lt;ArrowUpLeft
+                        className=&quot;directional-icon&quot;
+                        size={21}
+                        strokeWidth={1.25}
+                        aria-hidden=&quot;true&quot;
+                      /&gt;
+                    &lt;/a&gt;
+                  &lt;/div&gt;
+                &lt;/motion.article&gt;
+              ))}
+            &lt;/motion.div&gt;
+            &lt;p className=&quot;projects-hint&quot;&gt;
+              &lt;Maximize2 size={12} strokeWidth={1.3} aria-hidden=&quot;true&quot; /&gt;
+              {t.projectsHint}
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/section&gt;
+
+        &lt;section
+          id=&quot;about&quot;
+          className=&quot;about-section&quot;
+          aria-labelledby=&quot;about-heading&quot;
+        &gt;
+          &lt;motion.div
+            className=&quot;shell about-inner&quot;
+            variants={stagger}
+            initial={reduceMotion ? false : &quot;hidden&quot;}
+            whileInView=&quot;visible&quot;
+            viewport={{ once: true, amount: 0.25 }}
+          &gt;
+            &lt;motion.div className=&quot;about-heading&quot; variants={reveal}&gt;
+              &lt;p className=&quot;eyebrow&quot;&gt;
+                &lt;span aria-hidden=&quot;true&quot; /&gt;
+                {t.aboutLabel}
+              &lt;/p&gt;
+              &lt;h2 id=&quot;about-heading&quot;&gt;
+                {t.aboutLine}
+                &lt;br /&gt;
+                &lt;span&gt;{t.aboutAccent}&lt;/span&gt;
+              &lt;/h2&gt;
+            &lt;/motion.div&gt;
+            &lt;motion.div className=&quot;about-copy&quot; variants={reveal}&gt;
+              &lt;p className=&quot;about-lead&quot;&gt;{t.aboutText}&lt;/p&gt;
+              &lt;p className=&quot;about-detail&quot;&gt;{t.aboutDetail}&lt;/p&gt;
+              &lt;a className=&quot;about-link&quot; href=&quot;#projects&quot;&gt;
+                {t.aboutCta}
+                &lt;ArrowUpLeft
+                  size={18}
+                  strokeWidth={1.3}
+                  className=&quot;directional-icon&quot;
+                  aria-hidden=&quot;true&quot;
+                /&gt;
+              &lt;/a&gt;
+            &lt;/motion.div&gt;
+          &lt;/motion.div&gt;
+        &lt;/section&gt;
+      &lt;/main&gt;
+
+      &lt;footer className=&quot;site-footer&quot;&gt;
+        &lt;div className=&quot;shell&quot;&gt;
+          &lt;div className=&quot;footer-top&quot;&gt;
+            &lt;div className=&quot;footer-brand&quot;&gt;
+              &lt;Wordmark label={t.brandLabel} footer /&gt;
+              &lt;span&gt;{t.footerCaption}&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;p className=&quot;footer-line&quot;&gt;{t.footerLine}&lt;/p&gt;
+            &lt;a className=&quot;back-to-top&quot; href=&quot;#home&quot;&gt;
+              &lt;span&gt;{t.top}&lt;/span&gt;
+              &lt;span className=&quot;top-arrow&quot;&gt;
+                &lt;ArrowUp size={20} strokeWidth={1.3} aria-hidden=&quot;true&quot; /&gt;
+              &lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+          &lt;div className=&quot;footer-bottom&quot;&gt;
+            &lt;p&gt;
+              &lt;span dir=&quot;ltr&quot;&gt;&amp;copy; {new Date().getFullYear()}&lt;/span&gt;{&quot; &quot;}
+              {t.footerRights}
+            &lt;/p&gt;
+            &lt;span dir=&quot;ltr&quot; className=&quot;footer-signature&quot;&gt;
+              AGHIAD / PORTFOLIO
+            &lt;/span&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/footer&gt;
+
+      &lt;ProjectPreview
+        language={language}
+        selectedIndex={previewIndex}
+        onSelect={setPreviewIndex}
+        onClose={() =&gt; setPreviewIndex(null)}
+      /&gt;
+    &lt;/div&gt;
+  );
+}</code></pre></section>
+<section class="file" aria-labelledby="file-3"><h2 id="file-3">اسم الملف 3: <bdi>src/content.ts</bdi></h2><p>لغة الملف: <strong>TypeScript</strong></p><p>امتداد الملف: <bdi>.ts</bdi></p><p>مكان اللصق: داخل مجلد src. البيانات الحقيقية للمشاريع والنصوص العربية والإنجليزية، دون تغيير روابط المشاريع.</p><button type="button" data-code="code-3">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-3">export type Language = &quot;ar&quot; | &quot;en&quot;;
+export type SectionId = &quot;home&quot; | &quot;projects&quot; | &quot;about&quot;;
+
+// Verified against the live pages. Keep these three URLs unchanged.
+export const projects = [
+  {
+    id: &quot;01&quot;,
+    name: &quot;Luxury Massage &amp; Spa&quot;,
+    nameLanguage: &quot;en&quot;,
+    url: &quot;https://aguad246-oss.github.io/msag2/&quot;,
+    image: &quot;./images/msag2-preview.webp&quot;,
+    tone: &quot;sand&quot;,
+    category: { ar: &quot;مساج وسبا&quot;, en: &quot;Massage &amp; spa&quot; },
+    description: {
+      ar: &quot;موقع لمركز مساج وسبا، يعرض جلسات الاسترخاء والباقات، مع إمكانية طلب حجز موعد عبر واتساب.&quot;,
+      en: &quot;A massage and spa website presenting relaxation treatments and packages, with appointment requests via WhatsApp.&quot;,
+    },
+  },
+  {
+    id: &quot;02&quot;,
+    name: &quot;كوكب الخدمات&quot;,
+    nameLanguage: &quot;ar&quot;,
+    url: &quot;https://aguad246-oss.github.io/kokb-alkadmat/&quot;,
+    image: &quot;./images/kokb-alkadmat-preview.webp&quot;,
+    tone: &quot;stone&quot;,
+    category: { ar: &quot;خدمات إلكترونية&quot;, en: &quot;Electronic services&quot; },
+    description: {
+      ar: &quot;موقع للخدمات الإلكترونية الحكومية والتجارية، يعرّف بالخدمات المتاحة وخطوات طلبها ووسائل التواصل.&quot;,
+      en: &quot;A government and business e-services website presenting available services, the request process, and contact options.&quot;,
+    },
+  },
+  {
+    id: &quot;03&quot;,
+    name: &quot;Massage &amp; Relax&quot;,
+    nameLanguage: &quot;en&quot;,
+    url: &quot;https://aguad246-oss.github.io/msaag/&quot;,
+    image: &quot;./images/msaag-preview.webp&quot;,
+    tone: &quot;clay&quot;,
+    category: { ar: &quot;مساج واسترخاء&quot;, en: &quot;Massage &amp; relaxation&quot; },
+    description: {
+      ar: &quot;موقع لمركز مساج واسترخاء، يعرض أنواع الجلسات ومعلومات المركز، ويتيح طلب حجز موعد.&quot;,
+      en: &quot;A massage and relaxation website featuring treatment types, information about the center, and appointment requests.&quot;,
+    },
+  },
+] as const;
+
+export const copy = {
+  ar: {
+    pageTitle: &quot;Aghiad | أغيد - ملف الأعمال&quot;,
+    pageDescription:
+      &quot;ملف أعمال أغيد Aghiad. إنشاء وتنفيذ المشاريع بمساعدة أدوات الذكاء الاصطناعي. استكشف مشاريعي الثلاثة ومواقعها الفعلية.&quot;,
+    nav: { home: &quot;الرئيسية&quot;, projects: &quot;الأعمال&quot;, about: &quot;عن أغيد&quot; },
+    skip: &quot;انتقل إلى المحتوى&quot;,
+    brandLabel: &quot;أغيد، العودة إلى الرئيسية&quot;,
+    navigationLabel: &quot;التنقل الرئيسي&quot;,
+    openMenu: &quot;فتح القائمة&quot;,
+    closeMenu: &quot;إغلاق القائمة&quot;,
+    mobileNavigation: &quot;قائمة التنقل للجوال&quot;,
+    language: &quot;التبديل إلى اللغة الإنجليزية&quot;,
+    headerLink: &quot;تصفّح الأعمال&quot;,
+    heroEyebrow: &quot;أغيد | مساحة للأفكار والتنفيذ&quot;,
+    heroLine: &quot;أفكار تتحوّل إلى&quot;,
+    heroAccent: &quot;تجارب رقمية.&quot;,
+    heroDescription:
+      &quot;أستخدم أدوات الذكاء الاصطناعي لإنشاء وتنفيذ المشاريع. هنا، أشاركك ما أنجزته.&quot;,
+    discover: &quot;استكشف أعمالي&quot;,
+    aboutLink: &quot;تعرّف عليّ&quot;,
+    scroll: &quot;مرّر للاستكشاف&quot;,
+    projectsLabel: &quot;مجموعة الأعمال&quot;,
+    projectsTitle: &quot;ثلاثة مشاريع. تجارب مختلفة.&quot;,
+    projectsIntro:
+      &quot;من الفكرة إلى الموقع. هذه مشاريعي التي أنشأتها بمساعدة الذكاء الاصطناعي.&quot;,
+    projectsHint: &quot;اضغط على الصورة لمعاينة المشروع بحجم أكبر.&quot;,
+    projectVisit: &quot;مشاهدة المشروع&quot;,
+    preview: &quot;تكبير المعاينة&quot;,
+    previewAlt: &quot;لقطة فعلية للصفحة الرئيسية لموقع&quot;,
+    newTab: &quot;يفتح في علامة تبويب جديدة&quot;,
+    aboutLabel: &quot;عن أغيد&quot;,
+    aboutLine: &quot;الفكرة هي البداية.&quot;,
+    aboutAccent: &quot;والتنفيذ يصنع التجربة.&quot;,
+    aboutText:
+      &quot;أنا أغيد، أعمل على إنشاء وتنفيذ المشاريع باستخدام أدوات الذكاء الاصطناعي.&quot;,
+    aboutDetail:
+      &quot;أعرض هنا مشاريعي الثلاثة كما هي، لتتعرف عليها وتستكشف كل تجربة بنفسك من خلال موقعها المباشر.&quot;,
+    aboutCta: &quot;شاهد مجموعة الأعمال&quot;,
+    footerLine: &quot;من الفكرة، إلى ما تراه.&quot;,
+    footerCaption: &quot;ملف أعمال شخصي&quot;,
+    footerRights: &quot;أغيد. جميع الحقوق محفوظة.&quot;,
+    top: &quot;العودة للأعلى&quot;,
+    dialogLabel: &quot;معاينة المشروع&quot;,
+    closePreview: &quot;إغلاق المعاينة&quot;,
+    previousProject: &quot;المشروع السابق&quot;,
+    nextProject: &quot;المشروع التالي&quot;,
+    openWebsite: &quot;زيارة الموقع&quot;,
+  },
+  en: {
+    pageTitle: &quot;Aghiad | Personal Portfolio&quot;,
+    pageDescription:
+      &quot;Aghiad&#x27;s personal portfolio. Projects created and implemented with the help of AI tools. Explore my three projects and their live websites.&quot;,
+    nav: { home: &quot;Home&quot;, projects: &quot;Work&quot;, about: &quot;About&quot; },
+    skip: &quot;Skip to content&quot;,
+    brandLabel: &quot;Aghiad, back to home&quot;,
+    navigationLabel: &quot;Main navigation&quot;,
+    openMenu: &quot;Open menu&quot;,
+    closeMenu: &quot;Close menu&quot;,
+    mobileNavigation: &quot;Mobile navigation&quot;,
+    language: &quot;Switch to Arabic&quot;,
+    headerLink: &quot;Explore the work&quot;,
+    heroEyebrow: &quot;AGHIAD | IDEAS INTO REALITY&quot;,
+    heroLine: &quot;Ideas become&quot;,
+    heroAccent: &quot;digital experiences.&quot;,
+    heroDescription:
+      &quot;I use AI tools to create and implement projects. This is a space to share what I&#x27;ve made.&quot;,
+    discover: &quot;Explore my work&quot;,
+    aboutLink: &quot;A little about me&quot;,
+    scroll: &quot;Scroll to explore&quot;,
+    projectsLabel: &quot;THE COLLECTION&quot;,
+    projectsTitle: &quot;Three projects. Different experiences.&quot;,
+    projectsIntro:
+      &quot;From an idea to a live website. Explore the projects I&#x27;ve created with the help of AI.&quot;,
+    projectsHint: &quot;Select an image to take a closer look at the project.&quot;,
+    projectVisit: &quot;View project&quot;,
+    preview: &quot;Enlarge preview&quot;,
+    previewAlt: &quot;An actual homepage screenshot of&quot;,
+    newTab: &quot;Opens in a new tab&quot;,
+    aboutLabel: &quot;ABOUT AGHIAD&quot;,
+    aboutLine: &quot;It starts with an idea.&quot;,
+    aboutAccent: &quot;Then comes the experience.&quot;,
+    aboutText:
+      &quot;I&#x27;m Aghiad. I create and implement projects using artificial intelligence tools.&quot;,
+    aboutDetail:
+      &quot;Here are my three projects, just as they are. Take a closer look and explore each experience on its live website.&quot;,
+    aboutCta: &quot;Explore the collection&quot;,
+    footerLine: &quot;From an idea to something real.&quot;,
+    footerCaption: &quot;A personal portfolio&quot;,
+    footerRights: &quot;Aghiad. All rights reserved.&quot;,
+    top: &quot;Back to top&quot;,
+    dialogLabel: &quot;PROJECT PREVIEW&quot;,
+    closePreview: &quot;Close preview&quot;,
+    previousProject: &quot;Previous project&quot;,
+    nextProject: &quot;Next project&quot;,
+    openWebsite: &quot;Visit website&quot;,
+  },
+} as const;</code></pre></section>
+<section class="file" aria-labelledby="file-4"><h2 id="file-4">اسم الملف 4: <bdi>src/components/ProjectPreview.tsx</bdi></h2><p>لغة الملف: <strong>TypeScript مع JSX (TSX)</strong></p><p>امتداد الملف: <bdi>.tsx</bdi></p><p>مكان اللصق: داخل مجلد components الموجود داخل src. نافذة تكبير الصور والتنقل بين المشاريع الثلاثة.</p><button type="button" data-code="code-4">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-4">import { useEffect, useRef } from &quot;react&quot;;
+import { AnimatePresence, motion, useReducedMotion } from &quot;framer-motion&quot;;
+import { ArrowUpLeft, ChevronLeft, ChevronRight, X } from &quot;lucide-react&quot;;
+import { copy, projects } from &quot;../content&quot;;
+import type { Language } from &quot;../content&quot;;
+
+type Props = {
+  language: Language;
+  selectedIndex: number | null;
+  onSelect: (index: number) =&gt; void;
+  onClose: () =&gt; void;
+};
+
+export default function ProjectPreview({
+  language,
+  selectedIndex,
+  onSelect,
+  onClose,
+}: Props) {
+  const dialog = useRef&lt;HTMLDialogElement&gt;(null);
+  const isOpen = selectedIndex !== null;
+  const project = projects[selectedIndex ?? 0];
+  const t = copy[language];
+  const reducedMotion = useReducedMotion();
+
+  useEffect(() =&gt; {
+    const element = dialog.current;
+    if (!element || !isOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    element.showModal();
+    document.body.style.overflow = &quot;hidden&quot;;
+    return () =&gt; {
+      document.body.style.overflow = previousOverflow;
+      if (element.open) element.close();
+    };
+  }, [isOpen]);
+
+  const move = (step: number) =&gt;
+    onSelect(((selectedIndex ?? 0) + step + projects.length) % projects.length);
+
+  return (
+    &lt;dialog
+      ref={dialog}
+      className=&quot;preview-dialog&quot;
+      aria-labelledby=&quot;preview-title&quot;
+      aria-describedby=&quot;preview-description&quot;
+      onClose={onClose}
+      onCancel={(event) =&gt; {
+        event.preventDefault();
+        onClose();
+      }}
+      onClick={(event) =&gt; {
+        if (event.target !== event.currentTarget) return;
+        const rect = event.currentTarget.getBoundingClientRect();
+        if (
+          event.clientX &lt; rect.left ||
+          event.clientX &gt; rect.right ||
+          event.clientY &lt; rect.top ||
+          event.clientY &gt; rect.bottom
+        )
+          onClose();
+      }}
+      onKeyDown={(event) =&gt; {
+        if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowRight&quot;) {
+          event.preventDefault();
+          const forward =
+            language === &quot;ar&quot;
+              ? event.key === &quot;ArrowLeft&quot;
+              : event.key === &quot;ArrowRight&quot;;
+          move(forward ? 1 : -1);
+        }
+      }}
+    &gt;
+      &lt;div className=&quot;preview-header&quot;&gt;
+        &lt;div&gt;
+          &lt;p className=&quot;preview-label&quot;&gt;{t.dialogLabel}&lt;/p&gt;
+          &lt;h2 id=&quot;preview-title&quot;&gt;
+            &lt;bdi lang={project.nameLanguage}&gt;{project.name}&lt;/bdi&gt;
+          &lt;/h2&gt;
+        &lt;/div&gt;
+        &lt;button
+          type=&quot;button&quot;
+          className=&quot;preview-close&quot;
+          onClick={onClose}
+          aria-label={t.closePreview}
+          autoFocus
+        &gt;
+          &lt;X size={23} strokeWidth={1.4} /&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div className=&quot;preview-image-area&quot;&gt;
+        &lt;AnimatePresence mode=&quot;wait&quot; initial={false}&gt;
+          {isOpen &amp;&amp; (
+            &lt;motion.img
+              key={project.id}
+              src={project.image}
+              alt={`${t.previewAlt} ${project.name}`}
+              width={1440}
+              height={1000}
+              initial={reducedMotion ? false : { opacity: 0, y: 7 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: reducedMotion ? 0 : 0.18 }}
+            /&gt;
+          )}
+        &lt;/AnimatePresence&gt;
+      &lt;/div&gt;
+      &lt;div className=&quot;preview-bottom&quot;&gt;
+        &lt;div className=&quot;preview-caption&quot;&gt;
+          &lt;p id=&quot;preview-description&quot;&gt;{project.description[language]}&lt;/p&gt;
+          &lt;a
+            className=&quot;preview-url&quot;
+            href={project.url}
+            target=&quot;_blank&quot;
+            rel=&quot;noopener noreferrer&quot;
+            dir=&quot;ltr&quot;
+          &gt;
+            {project.url.replace(&quot;https://&quot;, &quot;&quot;)}
+          &lt;/a&gt;
+        &lt;/div&gt;
+        &lt;a
+          className=&quot;button button-dark&quot;
+          href={project.url}
+          target=&quot;_blank&quot;
+          rel=&quot;noopener noreferrer&quot;
+          aria-label={`${t.openWebsite}: ${project.name}. ${t.newTab}`}
+        &gt;
+          {t.openWebsite}
+          &lt;ArrowUpLeft
+            size={18}
+            strokeWidth={1.4}
+            className=&quot;directional-icon&quot;
+            aria-hidden=&quot;true&quot;
+          /&gt;
+        &lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div className=&quot;preview-controls&quot;&gt;
+        &lt;button
+          type=&quot;button&quot;
+          onClick={() =&gt; move(-1)}
+          aria-label={t.previousProject}
+        &gt;
+          {language === &quot;ar&quot; ? (
+            &lt;ChevronRight size={19} strokeWidth={1.4} /&gt;
+          ) : (
+            &lt;ChevronLeft size={19} strokeWidth={1.4} /&gt;
+          )}
+          &lt;span&gt;{t.previousProject}&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;span
+          className=&quot;preview-counter&quot;
+          dir=&quot;ltr&quot;
+          role=&quot;status&quot;
+          aria-live=&quot;polite&quot;
+        &gt;
+          {project.id}
+          &lt;span&gt; / 03&lt;/span&gt;
+        &lt;/span&gt;
+        &lt;button
+          type=&quot;button&quot;
+          onClick={() =&gt; move(1)}
+          aria-label={t.nextProject}
+        &gt;
+          &lt;span&gt;{t.nextProject}&lt;/span&gt;
+          {language === &quot;ar&quot; ? (
+            &lt;ChevronLeft size={19} strokeWidth={1.4} /&gt;
+          ) : (
+            &lt;ChevronRight size={19} strokeWidth={1.4} /&gt;
+          )}
+        &lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/dialog&gt;
+  );
+}</code></pre></section>
+<section class="file" aria-labelledby="file-5"><h2 id="file-5">اسم الملف 5: <bdi>src/index.css</bdi></h2><p>لغة الملف: <strong>CSS</strong></p><p>امتداد الملف: <bdi>.css</bdi></p><p>مكان اللصق: داخل مجلد src. استبدل محتوى index.css كاملا بهذا التنسيق.</p><button type="button" data-code="code-5">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-5">@import &quot;tailwindcss&quot; source(none);
+@source &quot;./&quot;;
+
+@font-face {
+  font-family: &quot;Zain&quot;;
+  src: url(&quot;./assets/fonts/zain-300.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Zain&quot;;
+  src: url(&quot;./assets/fonts/zain-400.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Zain&quot;;
+  src: url(&quot;./assets/fonts/zain-700.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Zain&quot;;
+  src: url(&quot;./assets/fonts/zain-800.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Manrope&quot;;
+  src: url(&quot;./assets/fonts/manrope-400-800.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: &quot;Cormorant Garamond&quot;;
+  src: url(&quot;./assets/fonts/cormorant-garamond-latin.woff2&quot;) format(&quot;woff2&quot;);
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: &quot;Zain&quot;, &quot;Manrope&quot;, sans-serif;
+  --color-cream: #f9f6f0;
+  --color-clay: #9a4e32;
+  --color-ink: #302c27;
+}
+
+:root {
+  font-family: &quot;Zain&quot;, &quot;Manrope&quot;, sans-serif;
+  color: #302c27;
+  background: #f9f6f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --cream: #f9f6f0;
+  --ink: #302c27;
+  --clay: #9a4e32;
+  --muted: #716b62;
+  --line: #dfd8cd;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 108px;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button,
+a,
+img {
+  -webkit-user-drag: none;
+}
+button,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 5px;
+}
+::selection {
+  color: var(--cream);
+  background: var(--clay);
+}
+main:focus {
+  outline: none;
+}
+.shell {
+  width: calc(100% - 128px);
+  max-width: 1280px;
+  margin-inline: auto;
+}
+.skip-link {
+  position: fixed;
+  top: 12px;
+  inset-inline-start: 16px;
+  z-index: 150;
+  padding: 10px 22px;
+  background: var(--ink);
+  color: var(--cream);
+  transform: translateY(-160%);
+  font-size: 18px;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--clay);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.eyebrow &gt; span {
+  display: block;
+  width: 29px;
+  height: 1px;
+  background: currentColor;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  background: rgba(249, 246, 240, 0.98);
+  border-bottom: 1px solid rgba(76, 62, 47, 0.08);
+  transition:
+    box-shadow 0.35s,
+    background 0.35s;
+}
+.site-header.is-scrolled {
+  background: rgba(249, 246, 240, 0.94);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 4px 24px rgba(52, 38, 20, 0.05);
+}
+.header-inner {
+  height: 88px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 24px;
+}
+.wordmark {
+  justify-self: start;
+  font:
+    600 43px/1 &quot;Cormorant Garamond&quot;,
+    Georgia,
+    serif;
+  letter-spacing: -1.8px;
+}
+.wordmark span {
+  color: var(--clay);
+}
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+}
+.desktop-nav a {
+  position: relative;
+  padding-block: 30px;
+  font-size: 18px;
+  white-space: nowrap;
+  color: #71685e;
+  transition: color 0.25s;
+}
+.desktop-nav a::after {
+  content: &quot;&quot;;
+  position: absolute;
+  bottom: 24px;
+  inset-inline-start: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--clay);
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.3s;
+}
+.desktop-nav a:hover,
+.desktop-nav a[aria-current] {
+  color: var(--clay);
+}
+.desktop-nav a:hover::after,
+.desktop-nav a[aria-current]::after {
+  transform: scaleX(1);
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+}
+.header-work-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 17px;
+  white-space: nowrap;
+  transition: color 0.25s;
+}
+.header-work-link:hover {
+  color: var(--clay);
+}
+.header-separator {
+  height: 17px;
+  width: 1px;
+  background: #d6cec2;
+}
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+}
+.language-toggle span {
+  font:
+    500 11px &quot;Manrope&quot;,
+    sans-serif;
+  letter-spacing: 0.4px;
+}
+.language-toggle span:lang(ar) {
+  font-family: &quot;Zain&quot;, sans-serif;
+  font-size: 17px;
+  letter-spacing: 0;
+}
+.language-toggle:hover {
+  color: var(--clay);
+}
+.menu-toggle,
+.mobile-nav,
+.menu-backdrop {
+  display: none;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #e2d9c9;
+}
+.hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+}
+.hero-wash {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    transparent 38%,
+    rgba(232, 224, 211, 0.08) 62%,
+    rgba(232, 224, 211, 0.18) 100%
+  );
+}
+.hero-inner {
+  min-height: 682px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  direction: ltr;
+  padding-block: 62px 80px;
+}
+.hero-copy {
+  width: 480px;
+  max-width: 44%;
+}
+.hero-eyebrow {
+  color: #705b45;
+  font-size: 16px;
+}
+.hero-name {
+  margin: 5px 0 9px;
+  font-family: &quot;Cormorant Garamond&quot;, Georgia, serif;
+  font-size: clamp(100px, 10vw, 144px);
+  font-weight: 500;
+  letter-spacing: -6px;
+  line-height: 1.05;
+}
+.hero-name &gt; span {
+  color: var(--clay);
+}
+.hero-copy[dir=&quot;rtl&quot;] .hero-name {
+  text-align: right;
+}
+.hero-headline {
+  font-size: 42px;
+  line-height: 1.18;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+}
+.hero-headline &gt; span {
+  color: var(--clay);
+}
+.hero-description {
+  max-width: 365px;
+  margin-top: 23px;
+  font-size: 19px;
+  line-height: 1.65;
+  color: #63594e;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 28px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 27px;
+  min-height: 51px;
+  padding: 12px 25px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-size: 17px;
+  white-space: nowrap;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+.button-clay {
+  color: #fffaf3;
+  background: var(--clay);
+}
+.button-clay:hover {
+  background: #7f3d26;
+  transform: translateY(-2px);
+}
+.button-dark {
+  color: var(--cream);
+  background: var(--ink);
+}
+.button-dark:hover {
+  background: var(--clay);
+}
+.button svg {
+  transition: transform 0.3s;
+}
+.button:hover svg {
+  transform: translateX(-3px);
+}
+.quiet-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 17px;
+  padding-block: 7px;
+  border-bottom: 1px solid #9e9180;
+  transition:
+    color 0.25s,
+    border-color 0.25s;
+}
+.quiet-link:hover {
+  color: var(--clay);
+  border-color: var(--clay);
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 27px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #625445;
+  font-size: 14px;
+}
+.hero-scroll svg {
+  transition: transform 0.3s;
+}
+.hero-scroll:hover svg {
+  transform: translateY(3px);
+}
+
+.projects-section {
+  padding-block: 87px 73px;
+  background: var(--cream);
+}
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 43px;
+}
+.section-eyebrow {
+  margin-bottom: 14px;
+}
+.section-heading h2 {
+  font-size: 42px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: -0.6px;
+}
+.section-intro {
+  max-width: 310px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--muted);
+  padding-bottom: 3px;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.project-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.project-preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1.27;
+  padding: 24px 20px;
+  border: 0;
+  border-radius: 3px;
+}
+.preview-sand {
+  background: #e5ddd0;
+}
+.preview-stone {
+  background: #e1e5e1;
+}
+.preview-clay {
+  background: #e9ddd2;
+}
+.project-preview &gt; img {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(58, 47, 35, 0.08);
+  box-shadow: 0 10px 24px rgba(44, 32, 19, 0.1);
+  transition:
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.7s;
+}
+.project-preview:hover &gt; img,
+.project-preview:focus-visible &gt; img {
+  transform: scale(1.035);
+  box-shadow: 0 14px 30px rgba(44, 32, 19, 0.18);
+}
+.preview-zoom {
+  position: absolute;
+  bottom: 14px;
+  inset-inline-end: 14px;
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background: rgba(249, 246, 240, 0.96);
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(5px);
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+}
+.project-preview:hover .preview-zoom,
+.project-preview:focus-visible .preview-zoom {
+  opacity: 1;
+  transform: translateY(0);
+}
+.project-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: 22px;
+}
+.project-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #826a54;
+  font-size: 15px;
+}
+.project-index {
+  font:
+    400 10px &quot;Manrope&quot;,
+    sans-serif;
+  color: #75695b;
+  letter-spacing: 0.7px;
+}
+.project-title {
+  margin-top: 10px;
+  margin-bottom: 13px;
+  min-height: 32px;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.project-title bdi:lang(en) {
+  display: inline-block;
+  font:
+    500 21px/1.45 &quot;Manrope&quot;,
+    sans-serif;
+  letter-spacing: -0.65px;
+}
+.project-title bdi:lang(ar),
+.preview-header h2 bdi:lang(ar) {
+  font-family: &quot;Zain&quot;, sans-serif;
+}
+.project-description {
+  flex: 1;
+  min-height: 77px;
+  font-size: 18px;
+  line-height: 1.65;
+  color: #776c60;
+}
+.project-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 19px 0 11px;
+  margin-top: 17px;
+  border-bottom: 1px solid #cdc3b6;
+  font-size: 17px;
+  color: var(--ink);
+  transition:
+    color 0.25s,
+    border-color 0.25s;
+}
+.project-link:hover {
+  color: var(--clay);
+  border-color: var(--clay);
+}
+.project-link svg {
+  transition: transform 0.3s;
+}
+.project-link:hover svg {
+  transform: translate(-3px, -3px);
+}
+.projects-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 31px;
+  font-size: 15px;
+  color: #6e6356;
+}
+
+.about-section {
+  padding-block: 77px 82px;
+  background: #9a4e32;
+  color: #fff3e1;
+}
+.about-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 118px;
+  align-items: center;
+}
+.about-heading &gt; .eyebrow {
+  color: #fbe6d0;
+  margin-bottom: 22px;
+}
+.about-heading h2 {
+  font-size: 44px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: -0.4px;
+}
+.about-heading h2 &gt; span {
+  color: #f4cfb6;
+}
+.about-lead {
+  font-size: 26px;
+  line-height: 1.65;
+}
+.about-detail {
+  margin-top: 12px;
+  font-size: 19px;
+  line-height: 1.7;
+  color: #f3dcca;
+}
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 23px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 243, 225, 0.55);
+  font-size: 18px;
+  transition: border-color 0.2s;
+}
+.about-link:hover {
+  border-color: #fff3e1;
+}
+.about-link:focus-visible {
+  outline-color: #fff3e1;
+}
+
+.site-footer {
+  background: #f3eee5;
+  padding-top: 38px;
+}
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding-bottom: 34px;
+}
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.footer-wordmark {
+  font-size: 43px;
+}
+.footer-brand &gt; span {
+  padding-inline-start: 23px;
+  border-inline-start: 1px solid #d2c6b7;
+  font-size: 15px;
+  color: #776959;
+}
+.footer-line {
+  font-size: 22px;
+  color: #716456;
+}
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 17px;
+  font-size: 16px;
+}
+.top-arrow {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #cfc1b1;
+  border-radius: 50%;
+  transition:
+    color 0.25s,
+    background 0.25s,
+    border-color 0.25s;
+}
+.back-to-top:hover .top-arrow {
+  color: #fff3e1;
+  background: var(--clay);
+  border-color: var(--clay);
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  min-height: 57px;
+  border-top: 1px solid #ded4c7;
+  font-size: 14px;
+  color: #706250;
+}
+.footer-bottom p &gt; span {
+  font:
+    11px &quot;Manrope&quot;,
+    sans-serif;
+  margin-inline-end: 5px;
+}
+.footer-signature {
+  font:
+    400 9px &quot;Manrope&quot;,
+    sans-serif;
+  letter-spacing: 1.8px;
+}
+
+.preview-dialog {
+  position: fixed;
+  width: min(1120px, calc(100% - 64px));
+  max-width: none;
+  max-height: calc(100dvh - 48px);
+  padding: 0;
+  margin: auto;
+  border: 0;
+  border-radius: 4px;
+  background: var(--cream);
+  color: var(--ink);
+  overscroll-behavior: contain;
+  box-shadow: 0 30px 100px rgba(32, 22, 14, 0.3);
+}
+.preview-dialog:not([open]) {
+  display: none;
+}
+.preview-dialog::backdrop {
+  background: rgba(33, 29, 24, 0.72);
+  backdrop-filter: blur(6px);
+}
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 19px 28px;
+}
+.preview-label {
+  font-size: 14px;
+  color: #7d6953;
+  margin-bottom: 4px;
+}
+.preview-header h2 {
+  font-size: 27px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+.preview-header h2 bdi:lang(en) {
+  font:
+    500 23px/1.4 &quot;Manrope&quot;,
+    sans-serif;
+  letter-spacing: -0.5px;
+}
+.preview-close {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #d9d0c2;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  transition: background 0.25s;
+}
+.preview-close:hover {
+  background: #e8dfd1;
+}
+.preview-image-area {
+  height: min(52vh, 560px);
+  display: grid;
+  place-items: center;
+  background: #e7e0d5;
+  padding: 16px 28px;
+  overflow: hidden;
+}
+.preview-image-area img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.preview-bottom {
+  padding: 19px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.preview-caption {
+  max-width: 680px;
+}
+.preview-caption p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #675a4b;
+}
+.preview-url {
+  display: inline-block;
+  margin-top: 8px;
+  font:
+    11px/1.6 &quot;Manrope&quot;,
+    sans-serif;
+  color: var(--clay);
+  overflow-wrap: anywhere;
+}
+.preview-url:hover {
+  text-decoration: underline;
+}
+.preview-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 13px 28px;
+}
+.preview-controls &gt; button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  padding: 7px 0;
+  color: #685948;
+  background: transparent;
+  font-size: 17px;
+}
+.preview-controls &gt; button:hover {
+  color: var(--clay);
+}
+.preview-counter {
+  font:
+    500 12px &quot;Manrope&quot;,
+    sans-serif;
+}
+.preview-counter &gt; span {
+  color: #716250;
+}
+
+html[lang=&quot;en&quot;] {
+  font-family: &quot;Manrope&quot;, sans-serif;
+}
+html[lang=&quot;en&quot;] .directional-icon {
+  scale: -1 1;
+}
+html[lang=&quot;en&quot;] .desktop-nav a {
+  font-size: 13px;
+}
+html[lang=&quot;en&quot;] .header-work-link {
+  font-size: 12px;
+}
+html[lang=&quot;en&quot;] .eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+html[lang=&quot;en&quot;] .hero-headline {
+  font-size: 35px;
+  line-height: 1.3;
+  letter-spacing: -1.4px;
+  font-weight: 400;
+}
+html[lang=&quot;en&quot;] .hero-description {
+  font-size: 14px;
+  line-height: 1.9;
+}
+html[lang=&quot;en&quot;] .button,
+html[lang=&quot;en&quot;] .quiet-link {
+  font-size: 12px;
+}
+html[lang=&quot;en&quot;] .hero-scroll {
+  font-size: 10px;
+}
+html[lang=&quot;en&quot;] .section-heading h2 {
+  font-size: 31px;
+  letter-spacing: -1px;
+  max-width: 560px;
+}
+html[lang=&quot;en&quot;] .section-intro {
+  font-size: 12px;
+  line-height: 1.9;
+}
+html[lang=&quot;en&quot;] .project-meta {
+  font-size: 10px;
+}
+html[lang=&quot;en&quot;] .project-description {
+  font-size: 12px;
+  line-height: 1.9;
+  min-height: 88px;
+}
+html[lang=&quot;en&quot;] .project-link {
+  font-size: 12px;
+}
+html[lang=&quot;en&quot;] .projects-hint {
+  font-size: 11px;
+}
+html[lang=&quot;en&quot;] .about-heading h2 {
+  font-size: 35px;
+  line-height: 1.5;
+  letter-spacing: -1.1px;
+}
+html[lang=&quot;en&quot;] .about-lead {
+  font-size: 20px;
+  line-height: 1.8;
+}
+html[lang=&quot;en&quot;] .about-detail {
+  font-size: 13px;
+  line-height: 1.9;
+}
+html[lang=&quot;en&quot;] .about-link {
+  font-size: 12px;
+}
+html[lang=&quot;en&quot;] .footer-brand &gt; span,
+html[lang=&quot;en&quot;] .back-to-top {
+  font-size: 11px;
+}
+html[lang=&quot;en&quot;] .footer-line {
+  font-size: 14px;
+}
+html[lang=&quot;en&quot;] .footer-bottom {
+  font-size: 10px;
+}
+html[lang=&quot;en&quot;] .preview-label {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+html[lang=&quot;en&quot;] .preview-caption p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+html[lang=&quot;en&quot;] .preview-controls &gt; button {
+  font-size: 12px;
+}
+
+@media (min-width: 1600px) {
+  .shell {
+    max-width: 1370px;
+  }
+  .hero-inner {
+    min-height: 760px;
+  }
+  .hero-copy {
+    width: 520px;
+  }
+  .hero-name {
+    font-size: 153px;
+  }
+  .hero-headline {
+    font-size: 47px;
+  }
+}
+@media (max-width: 1150px) {
+  .shell {
+    width: calc(100% - 80px);
+  }
+  .header-inner {
+    gap: 18px;
+    grid-template-columns: 0.8fr 1fr 1fr;
+  }
+  .header-actions {
+    gap: 15px;
+  }
+  .desktop-nav {
+    gap: 27px;
+  }
+  .hero-copy {
+    max-width: 45%;
+  }
+  .hero-name {
+    font-size: 117px;
+  }
+  .hero-headline {
+    font-size: 37px;
+  }
+  .hero-description {
+    font-size: 18px;
+  }
+  .hero-actions {
+    gap: 22px;
+  }
+  .button {
+    padding-inline: 19px;
+    gap: 18px;
+  }
+  .projects-grid {
+    gap: 23px;
+  }
+  .project-preview {
+    aspect-ratio: 1.17;
+    padding-inline: 14px;
+  }
+  .project-title bdi:lang(en) {
+    font-size: 17px;
+  }
+  .project-description {
+    font-size: 17px;
+    min-height: 85px;
+  }
+  .about-inner {
+    gap: 70px;
+  }
+  .about-heading h2 {
+    font-size: 38px;
+  }
+  .about-lead {
+    font-size: 23px;
+  }
+  .footer-brand &gt; span {
+    display: none;
+  }
+}
+@media (min-width: 801px) and (max-width: 960px) {
+  .shell {
+    width: calc(100% - 56px);
+  }
+  .header-work-link {
+    display: none;
+  }
+  .header-separator {
+    display: none;
+  }
+  .header-inner {
+    grid-template-columns: 1fr 1.3fr 0.7fr;
+  }
+  .hero-inner {
+    min-height: 660px;
+  }
+  .hero-copy {
+    max-width: 46%;
+  }
+  .hero-name {
+    font-size: 101px;
+  }
+  .hero-headline {
+    font-size: 35px;
+  }
+  .hero-actions {
+    gap: 18px;
+  }
+  .button {
+    font-size: 16px;
+    padding-inline: 15px;
+    gap: 14px;
+  }
+  .quiet-link {
+    font-size: 16px;
+    gap: 5px;
+  }
+  .section-heading {
+    gap: 35px;
+  }
+  .section-heading h2 {
+    font-size: 36px;
+  }
+  .section-intro {
+    max-width: 255px;
+    font-size: 17px;
+  }
+  .project-title bdi:lang(en) {
+    font-size: 14px;
+    letter-spacing: -0.5px;
+  }
+  .project-title {
+    font-size: 24px;
+  }
+  .project-description {
+    font-size: 16px;
+    min-height: 105px;
+  }
+  .project-preview {
+    padding-inline: 12px;
+  }
+  .about-inner {
+    gap: 35px;
+  }
+  .about-heading h2 {
+    font-size: 33px;
+  }
+  html[lang=&quot;en&quot;] .hero-headline {
+    font-size: 28px;
+  }
+  html[lang=&quot;en&quot;] .hero-actions {
+    gap: 15px;
+  }
+  html[lang=&quot;en&quot;] .button,
+  html[lang=&quot;en&quot;] .quiet-link {
+    font-size: 11px;
+  }
+  html[lang=&quot;en&quot;] .about-heading h2 {
+    font-size: 27px;
+  }
+}
+@media (max-width: 800px) {
+  html {
+    scroll-padding-top: 92px;
+  }
+  .shell {
+    width: calc(100% - 48px);
+  }
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    height: 75px;
+  }
+  .wordmark {
+    font-size: 39px;
+  }
+  .desktop-nav,
+  .header-work-link,
+  .header-separator {
+    display: none;
+  }
+  .header-actions {
+    gap: 24px;
+  }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 38px;
+    border: 0;
+    padding: 0;
+    color: var(--ink);
+    background: transparent;
+  }
+  .language-toggle {
+    gap: 7px;
+  }
+  .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    inset: 74px 0 auto;
+    padding: 18px 26px 24px;
+    background: var(--cream);
+    border-bottom: 1px solid #d0c1af;
+  }
+  .mobile-nav a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 25px;
+  }
+  .mobile-nav a[aria-current] {
+    color: var(--clay);
+  }
+  .nav-index {
+    font:
+      400 10px &quot;Manrope&quot;,
+      sans-serif;
+    color: #73604d;
+  }
+  .menu-backdrop {
+    display: block;
+    position: fixed;
+    z-index: 60;
+    inset: 75px 0 0;
+    width: 100%;
+    height: calc(100dvh - 75px);
+    border: 0;
+    background: rgba(38, 31, 23, 0.3);
+    backdrop-filter: blur(3px);
+  }
+  .hero-inner {
+    min-height: 842px;
+    align-items: flex-start;
+    padding-block: 47px 380px;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: none;
+  }
+  .hero-image {
+    object-position: 19% bottom;
+  }
+  .hero-wash {
+    background: linear-gradient(
+      180deg,
+      rgba(232, 225, 213, 0.98) 0%,
+      rgba(232, 225, 213, 0.95) 34%,
+      rgba(232, 225, 213, 0.6) 52%,
+      rgba(232, 225, 213, 0) 70%
+    );
+  }
+  .hero-eyebrow {
+    font-size: 15px;
+  }
+  .hero-name {
+    font-size: clamp(105px, 24vw, 145px);
+    margin-block: 1px 6px;
+    letter-spacing: -4px;
+  }
+  .hero-headline {
+    font-size: 37px;
+    line-height: 1.14;
+  }
+  .hero-headline br {
+    display: initial;
+  }
+  .hero-description {
+    max-width: 340px;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-top: 19px;
+  }
+  .hero-actions {
+    margin-top: 24px;
+    gap: 22px;
+  }
+  .button {
+    min-height: 50px;
+    padding: 11px 18px;
+    font-size: 16px;
+    gap: 17px;
+  }
+  .quiet-link {
+    font-size: 17px;
+    gap: 9px;
+  }
+  .quiet-link svg {
+    display: none;
+  }
+  .hero-scroll {
+    bottom: 23px;
+    padding: 5px 12px;
+    font-size: 14px;
+    color: #40372d;
+  }
+  .projects-section {
+    padding-block: 57px 45px;
+  }
+  .section-heading {
+    display: block;
+    margin-bottom: 30px;
+  }
+  .section-eyebrow {
+    font-size: 16px;
+    margin-bottom: 13px;
+  }
+  .section-heading h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    letter-spacing: -0.4px;
+  }
+  .section-intro {
+    margin-top: 16px;
+    max-width: 420px;
+    font-size: 18px;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .project-preview {
+    aspect-ratio: 1.25;
+    padding: 24px 19px;
+  }
+  .project-preview &gt; img {
+    border-radius: 1px;
+  }
+  .preview-zoom {
+    opacity: 1;
+    transform: none;
+    width: 34px;
+    height: 34px;
+    bottom: 12px;
+    inset-inline-end: 12px;
+  }
+  .project-info {
+    padding-top: 20px;
+  }
+  .project-meta {
+    font-size: 16px;
+  }
+  .project-title {
+    font-size: 29px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+  .project-title bdi:lang(en) {
+    font-size: 22px;
+  }
+  .project-description {
+    font-size: 19px;
+    min-height: auto;
+    line-height: 1.6;
+  }
+  .project-link {
+    margin-top: 10px;
+    padding-top: 15px;
+    padding-bottom: 11px;
+    font-size: 18px;
+  }
+  .projects-hint {
+    font-size: 14px;
+    text-align: center;
+    gap: 7px;
+    margin-top: 27px;
+  }
+  .projects-hint svg {
+    flex-shrink: 0;
+  }
+  .about-section {
+    padding-block: 53px 57px;
+  }
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .about-heading &gt; .eyebrow {
+    font-size: 16px;
+    margin-bottom: 19px;
+  }
+  .about-heading h2 {
+    font-size: 37px;
+    line-height: 1.35;
+  }
+  .about-lead {
+    font-size: 24px;
+  }
+  .about-detail {
+    font-size: 19px;
+    margin-top: 10px;
+  }
+  .about-link {
+    font-size: 18px;
+    margin-top: 22px;
+  }
+  .site-footer {
+    padding-top: 28px;
+  }
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding-bottom: 24px;
+  }
+  .footer-brand {
+    width: auto;
+  }
+  .footer-wordmark {
+    font-size: 40px;
+  }
+  .footer-line {
+    width: 100%;
+    order: 3;
+    font-size: 20px;
+    color: #70604f;
+  }
+  .back-to-top {
+    gap: 12px;
+    font-size: 15px;
+  }
+  .top-arrow {
+    width: 37px;
+    height: 37px;
+  }
+  .footer-bottom {
+    min-height: 62px;
+    gap: 15px;
+    font-size: 12px;
+  }
+  .footer-bottom p &gt; span {
+    font-size: 9px;
+  }
+  .footer-signature {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+  .preview-dialog {
+    width: calc(100% - 28px);
+    max-height: calc(100dvh - 32px);
+  }
+  .preview-header {
+    padding: 17px 18px;
+  }
+  .preview-header h2 bdi:lang(en) {
+    font-size: 18px;
+  }
+  .preview-header h2 {
+    font-size: 26px;
+  }
+  .preview-close {
+    width: 34px;
+    height: 34px;
+  }
+  .preview-label {
+    font-size: 13px;
+  }
+  .preview-image-area {
+    height: auto;
+    aspect-ratio: 1.35;
+    padding: 12px;
+  }
+  .preview-bottom {
+    display: block;
+    padding: 18px;
+  }
+  .preview-caption p {
+    font-size: 18px;
+  }
+  .preview-url {
+    font-size: 9px;
+  }
+  .preview-bottom .button {
+    width: 100%;
+    margin-top: 15px;
+    min-height: 43px;
+  }
+  .preview-controls {
+    padding: 10px 18px;
+  }
+  .preview-controls &gt; button {
+    font-size: 15px;
+    gap: 3px;
+  }
+  .preview-counter {
+    font-size: 11px;
+  }
+  html[lang=&quot;en&quot;] .mobile-nav a {
+    font-size: 20px;
+  }
+  html[lang=&quot;en&quot;] .hero-headline {
+    font-size: 32px;
+    line-height: 1.35;
+  }
+  html[lang=&quot;en&quot;] .hero-headline br {
+    display: initial;
+  }
+  html[lang=&quot;en&quot;] .hero-description {
+    max-width: 350px;
+    font-size: 13px;
+  }
+  html[lang=&quot;en&quot;] .section-heading h2 {
+    font-size: 29px;
+  }
+  html[lang=&quot;en&quot;] .section-intro {
+    font-size: 13px;
+  }
+  html[lang=&quot;en&quot;] .project-meta {
+    font-size: 11px;
+  }
+  html[lang=&quot;en&quot;] .project-description {
+    font-size: 13px;
+    min-height: auto;
+  }
+  html[lang=&quot;en&quot;] .project-link {
+    font-size: 13px;
+  }
+  html[lang=&quot;en&quot;] .about-heading h2 {
+    font-size: 29px;
+  }
+  html[lang=&quot;en&quot;] .about-lead {
+    font-size: 20px;
+  }
+  html[lang=&quot;en&quot;] .about-detail {
+    font-size: 13px;
+  }
+  html[lang=&quot;en&quot;] .footer-line {
+    font-size: 13px;
+  }
+  html[lang=&quot;en&quot;] .footer-bottom {
+    font-size: 8px;
+  }
+  html[lang=&quot;en&quot;] .preview-controls &gt; button {
+    font-size: 10px;
+    gap: 3px;
+  }
+}
+@media (min-width: 540px) and (max-width: 800px) {
+  .shell {
+    width: calc(100% - 72px);
+  }
+  .hero-inner {
+    min-height: 880px;
+  }
+  .hero-copy {
+    width: 490px;
+  }
+  .hero-name {
+    font-size: 140px;
+  }
+  .hero-headline {
+    font-size: 44px;
+  }
+  .hero-description {
+    max-width: 380px;
+  }
+  .projects-grid {
+    gap: 47px;
+  }
+  .project-preview {
+    aspect-ratio: 1.5;
+    padding: 30px;
+  }
+  .project-preview &gt; img {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+  }
+  .project-title bdi:lang(en) {
+    font-size: 25px;
+  }
+}
+@media (max-width: 370px) {
+  .shell {
+    width: calc(100% - 36px);
+  }
+  .hero-inner {
+    min-height: 810px;
+    padding-top: 38px;
+    padding-bottom: 330px;
+  }
+  .hero-name {
+    font-size: 99px;
+  }
+  .hero-headline {
+    font-size: 34px;
+  }
+  .hero-description {
+    font-size: 18px;
+  }
+  .hero-actions {
+    gap: 16px;
+  }
+  .button {
+    gap: 12px;
+    padding-inline: 14px;
+    font-size: 15px;
+  }
+  .quiet-link {
+    font-size: 15px;
+    gap: 7px;
+  }
+  .preview-controls {
+    padding-inline: 14px;
+  }
+  .preview-controls &gt; button {
+    font-size: 13px;
+    gap: 2px;
+  }
+  .section-heading h2 {
+    font-size: 31px;
+  }
+  .project-title bdi:lang(en) {
+    font-size: 19px;
+  }
+  .project-preview {
+    padding-inline: 15px;
+  }
+  .about-heading h2 {
+    font-size: 34px;
+  }
+  html[lang=&quot;en&quot;] .hero-actions {
+    gap: 15px;
+  }
+  html[lang=&quot;en&quot;] .button,
+  html[lang=&quot;en&quot;] .quiet-link {
+    font-size: 10px;
+  }
+  html[lang=&quot;en&quot;] .hero-headline {
+    font-size: 28px;
+  }
+  html[lang=&quot;en&quot;] .footer-signature {
+    font-size: 6px;
+    letter-spacing: 0.5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}</code></pre></section>
+<section class="file" aria-labelledby="file-6"><h2 id="file-6">اسم الملف 6: <bdi>src/main.tsx</bdi></h2><p>لغة الملف: <strong>TypeScript مع JSX (TSX)</strong></p><p>امتداد الملف: <bdi>.tsx</bdi></p><p>مكان اللصق: داخل مجلد src. ملف تشغيل React واستيراد التنسيق.</p><button type="button" data-code="code-6">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-6">import { StrictMode } from &quot;react&quot;;
+import { createRoot } from &quot;react-dom/client&quot;;
+import &quot;./index.css&quot;;
+import App from &quot;./App&quot;;
+
+createRoot(document.getElementById(&quot;root&quot;)!).render(
+  &lt;StrictMode&gt;
+    &lt;App /&gt;
+  &lt;/StrictMode&gt;
+);</code></pre></section>
+<section class="file" aria-labelledby="file-7"><h2 id="file-7">اسم الملف 7: <bdi>package.json</bdi></h2><p>لغة الملف: <strong>JSON</strong></p><p>امتداد الملف: <bdi>.json</bdi></p><p>مكان اللصق: المجلد الرئيسي. تعريف المكتبات وأوامر التشغيل.</p><button type="button" data-code="code-7">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-7">{
+  &quot;name&quot;: &quot;react-vite-tailwind&quot;,
+  &quot;private&quot;: true,
+  &quot;version&quot;: &quot;0.0.0&quot;,
+  &quot;type&quot;: &quot;module&quot;,
+  &quot;scripts&quot;: {
+    &quot;dev&quot;: &quot;vite&quot;,
+    &quot;build&quot;: &quot;vite build&quot;,
+    &quot;preview&quot;: &quot;vite preview&quot;
+  },
+  &quot;dependencies&quot;: {
+    &quot;clsx&quot;: &quot;2.1.1&quot;,
+    &quot;framer-motion&quot;: &quot;^14.14.0&quot;,
+    &quot;lucide-react&quot;: &quot;^1.84.0&quot;,
+    &quot;react&quot;: &quot;19.2.6&quot;,
+    &quot;react-dom&quot;: &quot;19.2.6&quot;,
+    &quot;tailwind-merge&quot;: &quot;3.4.0&quot;
+  },
+  &quot;devDependencies&quot;: {
+    &quot;@axe-core/playwright&quot;: &quot;^4.13.0&quot;,
+    &quot;@playwright/test&quot;: &quot;^1.65.1&quot;,
+    &quot;@tailwindcss/vite&quot;: &quot;4.1.17&quot;,
+    &quot;@types/node&quot;: &quot;22.19.17&quot;,
+    &quot;@types/react&quot;: &quot;19.2.7&quot;,
+    &quot;@types/react-dom&quot;: &quot;19.2.3&quot;,
+    &quot;@vitejs/plugin-react&quot;: &quot;5.1.1&quot;,
+    &quot;tailwindcss&quot;: &quot;4.1.17&quot;,
+    &quot;typescript&quot;: &quot;5.9.3&quot;,
+    &quot;vite&quot;: &quot;7.3.7&quot;,
+    &quot;vite-plugin-singlefile&quot;: &quot;2.3.0&quot;
+  }
+}</code></pre></section>
+<section class="file" aria-labelledby="file-8"><h2 id="file-8">اسم الملف 8: <bdi>vite.config.ts</bdi></h2><p>لغة الملف: <strong>TypeScript</strong></p><p>امتداد الملف: <bdi>.ts</bdi></p><p>مكان اللصق: المجلد الرئيسي. إعدادات أداة البناء Vite.</p><button type="button" data-code="code-8">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-8">import path from &quot;path&quot;;
+import { fileURLToPath } from &quot;url&quot;;
+import tailwindcss from &quot;@tailwindcss/vite&quot;;
+import react from &quot;@vitejs/plugin-react&quot;;
+import { defineConfig } from &quot;vite&quot;;
+import { viteSingleFile } from &quot;vite-plugin-singlefile&quot;;
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss(), viteSingleFile()],
+  resolve: {
+    alias: {
+      &quot;@&quot;: path.resolve(__dirname, &quot;src&quot;),
+    },
+  },
+});</code></pre></section>
+<section class="file" aria-labelledby="file-9"><h2 id="file-9">اسم الملف 9: <bdi>tsconfig.json</bdi></h2><p>لغة الملف: <strong>JSON مع تعليقات</strong></p><p>امتداد الملف: <bdi>.json</bdi></p><p>مكان اللصق: المجلد الرئيسي. إعدادات TypeScript.</p><button type="button" data-code="code-9">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-9">{
+  &quot;compilerOptions&quot;: {
+    &quot;target&quot;: &quot;ES2020&quot;,
+    &quot;useDefineForClassFields&quot;: true,
+    &quot;lib&quot;: [&quot;ES2020&quot;, &quot;DOM&quot;, &quot;DOM.Iterable&quot;],
+    &quot;module&quot;: &quot;ESNext&quot;,
+    &quot;skipLibCheck&quot;: true,
+    &quot;types&quot;: [&quot;node&quot;],
+
+    /* Bundler mode */
+    &quot;moduleResolution&quot;: &quot;bundler&quot;,
+    &quot;allowImportingTsExtensions&quot;: true,
+    &quot;resolveJsonModule&quot;: true,
+    &quot;isolatedModules&quot;: true,
+    &quot;noEmit&quot;: true,
+    &quot;jsx&quot;: &quot;react-jsx&quot;,
+
+    /* Path mapping */
+    &quot;baseUrl&quot;: &quot;.&quot;,
+    &quot;paths&quot;: {
+      &quot;@/*&quot;: [&quot;src/*&quot;]
+    },
+
+    /* Linting */
+    &quot;strict&quot;: true,
+    &quot;noUnusedLocals&quot;: true,
+    &quot;noUnusedParameters&quot;: true,
+    &quot;noFallthroughCasesInSwitch&quot;: true
+  },
+  &quot;include&quot;: [&quot;src&quot;, &quot;vite.config.ts&quot;]
+}</code></pre></section>
+<section class="file" aria-labelledby="file-10"><h2 id="file-10">اسم الملف 10: <bdi>public/favicon.svg</bdi></h2><p>لغة الملف: <strong>SVG (XML)</strong></p><p>امتداد الملف: <bdi>.svg</bdi></p><p>مكان اللصق: داخل مجلد public. أيقونة الموقع.</p><button type="button" data-code="code-10">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-10">&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot;&gt;
+  &lt;rect width=&quot;64&quot; height=&quot;64&quot; rx=&quot;12&quot; fill=&quot;#f9f6f0&quot;/&gt;
+  &lt;path d=&quot;m13 47 15-32h7l15 32h-8l-3-8H24l-3 8Zm14-15h9l-4.5-11Z&quot; fill=&quot;#9a4e32&quot;/&gt;
+  &lt;circle cx=&quot;53&quot; cy=&quot;47&quot; r=&quot;3&quot; fill=&quot;#9a4e32&quot;/&gt;
+&lt;/svg&gt;</code></pre></section>
+<section class="file" aria-labelledby="file-11"><h2 id="file-11">اسم الملف 11: <bdi>.gitignore</bdi></h2><p>لغة الملف: <strong>نص إعدادات Git</strong></p><p>امتداد الملف: <bdi>دون امتداد مستقل (.gitignore)</bdi></p><p>مكان اللصق: المجلد الرئيسي. يستثني الملفات المولدة من Git.</p><button type="button" data-code="code-11">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-11">node_modules/
+dist/
+artifacts/
+test-results/
+playwright-report/
+*.local</code></pre></section>
+<section class="file" aria-labelledby="file-12"><h2 id="file-12">اسم الملف 12: <bdi>playwright.config.ts</bdi></h2><p>لغة الملف: <strong>TypeScript</strong></p><p>امتداد الملف: <bdi>.ts</bdi></p><p>مكان اللصق: المجلد الرئيسي. إعداد اختبارات المتصفح، وليس مطلوبا لعرض الصفحة.</p><button type="button" data-code="code-12">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-12">import { defineConfig } from &quot;@playwright/test&quot;;
+
+export default defineConfig({
+  testDir: &quot;./tests&quot;,
+  fullyParallel: true,
+  workers: 2,
+  reporter: &quot;list&quot;,
+  timeout: 60000,
+  use: {
+    baseURL: &quot;http://127.0.0.1:4173&quot;,
+    browserName: &quot;chromium&quot;,
+    viewport: { width: 1440, height: 1000 },
+    ignoreHTTPSErrors: true,
+    reducedMotion: &quot;reduce&quot;,
+    screenshot: &quot;only-on-failure&quot;,
+    trace: &quot;retain-on-failure&quot;,
+  },
+  webServer: {
+    command: &quot;npm run preview -- --host 127.0.0.1 --port 4173&quot;,
+    url: &quot;http://127.0.0.1:4173&quot;,
+    reuseExistingServer: !process.env.CI,
+  },
+});</code></pre></section>
+<section class="file" aria-labelledby="file-13"><h2 id="file-13">اسم الملف 13: <bdi>tests/portfolio.spec.ts</bdi></h2><p>لغة الملف: <strong>TypeScript</strong></p><p>امتداد الملف: <bdi>.ts</bdi></p><p>مكان اللصق: داخل مجلد tests. اختبارات المحتوى والتنقل والروابط والتجاوب وإمكانية الوصول.</p><button type="button" data-code="code-13">نسخ الكود الكامل</button><pre dir="ltr" tabindex="0"><code id="code-13">import { expect, test } from &quot;@playwright/test&quot;;
+import AxeBuilder from &quot;@axe-core/playwright&quot;;
+import { readFileSync } from &quot;node:fs&quot;;
+
+const expectedProjects = [
+  {
+    name: &quot;Luxury Massage &amp; Spa&quot;,
+    url: &quot;https://aguad246-oss.github.io/msag2/&quot;,
+  },
+  {
+    name: &quot;كوكب الخدمات&quot;,
+    url: &quot;https://aguad246-oss.github.io/kokb-alkadmat/&quot;,
+  },
+  { name: &quot;Massage &amp; Relax&quot;, url: &quot;https://aguad246-oss.github.io/msaag/&quot; },
+];
+
+test(&quot;only the requested sections and three authentic projects are present&quot;, async ({
+  page,
+}) =&gt; {
+  const errors: string[] = [];
+  page.on(&quot;pageerror&quot;, (error) =&gt; errors.push(error.message));
+  await page.goto(&quot;/&quot;);
+  await expect(page).toHaveTitle(&quot;Aghiad | أغيد - ملف الأعمال&quot;);
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;lang&quot;, &quot;ar&quot;);
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;dir&quot;, &quot;rtl&quot;);
+  await expect(page.locator(&quot;main &gt; section&quot;)).toHaveCount(3);
+  await expect(page.locator(&quot;h1&quot;)).toHaveText(&quot;Aghiad.&quot;);
+  await expect(page.locator(&quot;.project-card&quot;)).toHaveCount(3);
+  await expect(page.locator(&quot;body&quot;)).not.toContainText(
+    /مهارات|شهادات|مبرمج محترف|سنوات من الخبرة|سلة المشتريات|إتمام الدفع|Checkout|Supellex|سوباليكس/,
+  );
+  await expect(
+    page.locator(&#x27;a[href^=&quot;mailto:&quot;], a[href^=&quot;tel:&quot;], form&#x27;),
+  ).toHaveCount(0);
+
+  for (const [index, project] of expectedProjects.entries()) {
+    const card = page.locator(&quot;.project-card&quot;).nth(index);
+    await expect(card.locator(&quot;h3&quot;)).toHaveText(project.name);
+    const link = card.locator(&quot;.project-link&quot;);
+    await expect(link).toHaveAttribute(&quot;href&quot;, project.url);
+    await expect(link).toHaveAttribute(&quot;target&quot;, &quot;_blank&quot;);
+    await expect(link).toHaveAttribute(&quot;rel&quot;, &quot;noopener noreferrer&quot;);
+    await card.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() =&gt;
+        card
+          .locator(&quot;img&quot;)
+          .evaluate(
+            (image: HTMLImageElement) =&gt;
+              image.complete &amp;&amp; image.naturalWidth &gt; 0,
+          ),
+      )
+      .toBe(true);
+  }
+  expect(errors).toEqual([]);
+});
+
+test(&quot;desktop navigation, calls to action and back-to-top work&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.getByRole(&quot;link&quot;, { name: &quot;استكشف أعمالي&quot;, exact: true }).click();
+  await expect(page).toHaveURL(/#projects$/);
+  await expect(
+    page.locator(&#x27;.desktop-nav a[href=&quot;#projects&quot;]&#x27;),
+  ).toHaveAttribute(&quot;aria-current&quot;, &quot;location&quot;);
+  await page.getByRole(&quot;link&quot;, { name: &quot;العودة للأعلى&quot;, exact: true }).click();
+  await expect(page).toHaveURL(/#home$/);
+  await expect.poll(() =&gt; page.evaluate(() =&gt; window.scrollY)).toBe(0);
+  await page.getByRole(&quot;link&quot;, { name: &quot;تعرّف عليّ&quot;, exact: true }).click();
+  await expect(page).toHaveURL(/#about$/);
+  await expect(page.locator(&#x27;.desktop-nav a[href=&quot;#about&quot;]&#x27;)).toHaveAttribute(
+    &quot;aria-current&quot;,
+    &quot;location&quot;,
+  );
+});
+
+test(&quot;mobile menu opens, navigates and closes with escape or backdrop&quot;, async ({
+  page,
+}) =&gt; {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(&quot;/&quot;);
+  const toggle = page.locator(&quot;.menu-toggle&quot;);
+  await toggle.click();
+  await expect(toggle).toHaveAttribute(&quot;aria-expanded&quot;, &quot;true&quot;);
+  await expect(page.locator(&quot;.mobile-nav&quot;)).toBeVisible();
+  await page.locator(&#x27;.mobile-nav a[href=&quot;#projects&quot;]&#x27;).click();
+  await expect(page).toHaveURL(/#projects$/);
+  await expect(toggle).toHaveAttribute(&quot;aria-expanded&quot;, &quot;false&quot;);
+  await expect(page.locator(&quot;.mobile-nav&quot;)).toHaveCount(0);
+  await toggle.click();
+  await page.keyboard.press(&quot;Escape&quot;);
+  await expect(toggle).toBeFocused();
+  await expect(toggle).toHaveAttribute(&quot;aria-expanded&quot;, &quot;false&quot;);
+  await toggle.click();
+  await page.locator(&quot;.menu-backdrop&quot;).click({ position: { x: 20, y: 600 } });
+  await expect(toggle).toHaveAttribute(&quot;aria-expanded&quot;, &quot;false&quot;);
+});
+
+for (const [index, project] of expectedProjects.entries()) {
+  test(`project ${index + 1} opens its unchanged live URL`, async ({
+    page,
+  }) =&gt; {
+    await page.goto(&quot;/&quot;);
+    const opened = page.waitForEvent(&quot;popup&quot;);
+    await page.locator(&quot;.project-link&quot;).nth(index).click();
+    const popup = await opened;
+    await popup.waitForLoadState(&quot;domcontentloaded&quot;);
+    expect(popup.url()).toBe(project.url);
+    expect(await popup.title()).toContain(project.name);
+    await popup.close();
+  });
+}
+
+test(&quot;responsive layouts have no horizontal overflow&quot;, async ({ page }) =&gt; {
+  await page.goto(&quot;/&quot;);
+  for (const width of [320, 360, 390, 520, 768, 820, 1024, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.waitForTimeout(100);
+    expect(
+      await page.evaluate(
+        () =&gt; document.documentElement.scrollWidth &lt;= window.innerWidth,
+      ),
+    ).toBe(true);
+    await expect(page.locator(&quot;.project-card&quot;)).toHaveCount(3);
+  }
+});
+
+test(&quot;keyboard users can skip navigation and motion preferences are respected&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.keyboard.press(&quot;Tab&quot;);
+  await expect(page.locator(&quot;.skip-link&quot;)).toBeFocused();
+  await page.keyboard.press(&quot;Enter&quot;);
+  await expect(page.locator(&quot;main&quot;)).toBeFocused();
+  expect(
+    await page.evaluate(
+      () =&gt; getComputedStyle(document.documentElement).scrollBehavior,
+    ),
+  ).toBe(&quot;auto&quot;);
+});
+
+test(&quot;real project previews open, cycle through exactly three projects and restore focus&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  const trigger = page.locator(&quot;.project-preview&quot;).first();
+  await trigger.click();
+  const dialog = page.getByRole(&quot;dialog&quot;);
+  await expect(dialog).toBeVisible();
+  await expect(page.locator(&quot;#preview-title&quot;)).toHaveText(
+    expectedProjects[0].name,
+  );
+  await expect(page.locator(&quot;body&quot;)).toHaveCSS(&quot;overflow&quot;, &quot;hidden&quot;);
+  await dialog
+    .getByRole(&quot;button&quot;, { name: &quot;المشروع التالي&quot;, exact: true })
+    .click();
+  await expect(page.locator(&quot;#preview-title&quot;)).toHaveText(
+    expectedProjects[1].name,
+  );
+  await page.keyboard.press(&quot;ArrowLeft&quot;);
+  await expect(page.locator(&quot;#preview-title&quot;)).toHaveText(
+    expectedProjects[2].name,
+  );
+  await dialog
+    .getByRole(&quot;button&quot;, { name: &quot;المشروع التالي&quot;, exact: true })
+    .click();
+  await expect(page.locator(&quot;#preview-title&quot;)).toHaveText(
+    expectedProjects[0].name,
+  );
+  await page.keyboard.press(&quot;ArrowRight&quot;);
+  await expect(page.locator(&quot;#preview-title&quot;)).toHaveText(
+    expectedProjects[2].name,
+  );
+  await page.keyboard.press(&quot;Escape&quot;);
+  await expect(dialog).not.toBeVisible();
+  await expect(trigger).toBeFocused();
+  await expect(page.locator(&quot;body&quot;)).not.toHaveCSS(&quot;overflow&quot;, &quot;hidden&quot;);
+});
+
+test(&quot;preview links retain the original URL and backdrop dismisses the dialog&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.locator(&quot;.project-preview&quot;).nth(1).click();
+  await expect(page.locator(&quot;.preview-bottom .button&quot;)).toHaveAttribute(
+    &quot;href&quot;,
+    expectedProjects[1].url,
+  );
+  await expect(page.locator(&quot;.preview-url&quot;)).toHaveAttribute(
+    &quot;href&quot;,
+    expectedProjects[1].url,
+  );
+  await page.mouse.click(5, 5);
+  await expect(page.getByRole(&quot;dialog&quot;)).not.toBeVisible();
+});
+
+test(&quot;language switch translates content, changes direction, and remembers the preference&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.locator(&quot;.language-toggle&quot;).click();
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;lang&quot;, &quot;en&quot;);
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;dir&quot;, &quot;ltr&quot;);
+  await expect(page).toHaveTitle(&quot;Aghiad | Personal Portfolio&quot;);
+  await expect(page.locator(&quot;.hero-description&quot;)).toContainText(&quot;AI tools&quot;);
+  await expect(page.locator(&quot;.project-card&quot;)).toHaveCount(3);
+  await page.reload();
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;lang&quot;, &quot;en&quot;);
+  await page.locator(&quot;.language-toggle&quot;).click();
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;lang&quot;, &quot;ar&quot;);
+  await expect(page.locator(&quot;html&quot;)).toHaveAttribute(&quot;dir&quot;, &quot;rtl&quot;);
+});
+
+test(&quot;mobile gallery remains usable and English has no horizontal overflow&quot;, async ({
+  page,
+}) =&gt; {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(&quot;/&quot;);
+  await page.locator(&quot;.project-preview&quot;).nth(2).click();
+  await expect(page.getByRole(&quot;dialog&quot;)).toBeVisible();
+  await page
+    .getByRole(&quot;button&quot;, { name: &quot;إغلاق المعاينة&quot;, exact: true })
+    .click();
+  await expect(page.getByRole(&quot;dialog&quot;)).not.toBeVisible();
+  await page.locator(&quot;.language-toggle&quot;).click();
+  for (const width of [320, 390, 768, 900, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.waitForTimeout(100);
+    expect(
+      await page.evaluate(
+        () =&gt; document.documentElement.scrollWidth &lt;= innerWidth,
+      ),
+    ).toBe(true);
+  }
+});
+
+test(&quot;desktop and mobile menu pass WCAG A and AA automated checks&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  for (const target of [
+    &quot;#about-heading&quot;,
+    &quot;#projects-heading&quot;,
+    &quot;.projects-grid&quot;,
+  ])
+    await page.locator(target).scrollIntoViewIfNeeded();
+  let audit = await new AxeBuilder({ page })
+    .withTags([&quot;wcag2a&quot;, &quot;wcag2aa&quot;, &quot;wcag21a&quot;, &quot;wcag21aa&quot;])
+    .analyze();
+  expect(audit.violations).toEqual([]);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() =&gt; window.scrollTo(0, 0));
+  await page.locator(&quot;.menu-toggle&quot;).click();
+  audit = await new AxeBuilder({ page })
+    .withTags([&quot;wcag2a&quot;, &quot;wcag2aa&quot;, &quot;wcag21a&quot;, &quot;wcag21aa&quot;])
+    .analyze();
+  expect(audit.violations).toEqual([]);
+});
+
+test(&quot;enlarged image dialog passes automated accessibility checks&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.locator(&quot;.project-preview&quot;).first().click();
+  const audit = await new AxeBuilder({ page })
+    .withTags([&quot;wcag2a&quot;, &quot;wcag2aa&quot;, &quot;wcag21a&quot;, &quot;wcag21aa&quot;])
+    .analyze();
+  expect(audit.violations).toEqual([]);
+});
+
+test(&quot;English content and navigation pass automated accessibility checks&quot;, async ({
+  page,
+}) =&gt; {
+  await page.goto(&quot;/&quot;);
+  await page.locator(&quot;.language-toggle&quot;).click();
+  for (const target of [&quot;#projects-heading&quot;, &quot;#about-heading&quot;])
+    await page.locator(target).scrollIntoViewIfNeeded();
+  const audit = await new AxeBuilder({ page })
+    .withTags([&quot;wcag2a&quot;, &quot;wcag2aa&quot;, &quot;wcag21a&quot;, &quot;wcag21aa&quot;])
+    .analyze();
+  expect(audit.violations).toEqual([]);
+});
+
+test(&quot;delivery page provides separate complete files and working copy buttons&quot;, async ({
+  page,
+  context,
+}) =&gt; {
+  await context.grantPermissions([&quot;clipboard-read&quot;, &quot;clipboard-write&quot;]);
+  await page.goto(&quot;/downloads/copy-code.html&quot;);
+  await expect(page.locator(&quot;.file&quot;)).toHaveCount(13);
+  await expect(page.locator(&quot;pre &gt; code&quot;)).toHaveCount(13);
+  await expect(page.locator(&quot;.file&quot;).nth(1)).toContainText(&quot;src/App.tsx&quot;);
+  await expect(page.locator(&quot;.file&quot;).nth(1)).toContainText(
+    &quot;TypeScript مع JSX (TSX)&quot;,
+  );
+  for (const [number, path] of [
+    [1, &quot;index.html&quot;],
+    [2, &quot;src/App.tsx&quot;],
+  ] as const) {
+    await page.locator(`[data-code=&quot;code-${number}&quot;]`).click();
+    await expect
+      .poll(() =&gt; page.evaluate(() =&gt; navigator.clipboard.readText()))
+      .toBe(readFileSync(path, &quot;utf8&quot;).trimEnd() + &quot;\n&quot;);
+  }
+});</code></pre></section>
+</main>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<script>
+let messageTimer;
+document.querySelectorAll('[data-code]').forEach(function(button) {
+  button.addEventListener('click', async function() {
+    const text = document.getElementById(button.dataset.code).textContent + '\n';
+    const status = document.getElementById('copy-status');
+    let copied = false;
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      }
+    } catch (_) {}
+    if (!copied) {
+      const field = document.createElement('textarea');
+      field.value = text;
+      field.style.position = 'fixed'; field.style.top = '-9999px';
+      document.body.appendChild(field); field.select();
+      try { copied = document.execCommand('copy'); } catch (_) {}
+      field.remove(); button.focus();
+    }
+    status.textContent = copied ? 'تم نسخ الملف كاملا. الصقه في المسار المحدد فوق الكود.' : 'تعذر النسخ التلقائي. يمكنك تحديد الكود داخل المربع ونسخه يدويا.';
+    clearTimeout(messageTimer);
+    messageTimer = setTimeout(function() { status.textContent = ''; }, 4000);
+  });
+});
+</script>
+</body>
+</html>
